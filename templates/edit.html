@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Редагувати книгу</title>
+</head>
+<body>
+    <h1>Редагування інформації</h1>
+    <form action="/books/{{ book.id }}/update" method="POST">
+        <label>Назва книги:</label><br>
+        <input type="text" name="title" value="{{ book.title }}" required>
+
+        <label>Автор:</label><br>
+        <input type="text" name="author" value="{{ book.author }}"><br><br>
+
+        <label>Рік видання:</label><br>
+        <input type="number" name="year" value="{{ book.year }}"><br><br>
+
+        <button type="submit">Оновити дані</button>
+    </form>
+    <br>
+    <a href="/books">Скасувати редагування</a>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Додати книгу</title>
+</head>
+<body>
+    <h1>Додати нову книгу до каталогу</h1>
+    <form action="/books/add" method="POST">
+        <label>Назва книги:</label><br>
+        <input type="text" name="title" required><br><br>
+
+        <label>Автор:</label><br>
+        <input type="text" name="author"><br><br>
+
+        <label>Рік видання:</label><br>
+        <input type="number" name="year"><br><br>
+
+        <button type="submit">Зберегти книгу</button>
+    </form>
+    <br>
+    <a href="/books">Повернутися до списку</a>
+</body>
+</html>
